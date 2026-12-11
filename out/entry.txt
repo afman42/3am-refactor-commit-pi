@@ -1,0 +1,1 @@
+Refactored the codebase at 3 a.m. because nobody asked and it looked sad; functions got better names, two modules vanished, and I have never been prouder.
